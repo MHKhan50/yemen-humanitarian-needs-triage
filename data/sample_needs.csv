@@ -1,0 +1,6 @@
+area,sector,people_affected,severity,access_constraint,source,observed_on
+Area A,water_sanitation,1500000,5,5,synthetic example,2026-01-01
+Area B,health,350000,5,5,synthetic example,2026-01-01
+Area C,immunisation,30000,4,2,synthetic example,2026-01-01
+Area D,food,6306,4,2,synthetic example,2026-01-01
+Area E,shelter,5334,3,2,synthetic example,2026-01-01

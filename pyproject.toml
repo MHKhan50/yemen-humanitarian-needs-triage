@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "yemenrelief-agentbench"
+version = "0.1.0"
+description = "Agentic decision-support benchmark for humanitarian needs prioritisation"
+requires-python = ">=3.9"
+dependencies = []
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+[project.scripts]
+yemenrelief = "yemenrelief.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
