@@ -12,9 +12,9 @@ infer positions or suggest routes through conflict areas. Every output is a reco
 - Reads a CSV of needs per area and sector: people affected, severity (1–5), access constraint (1–5), source and
   observation date.
 - Validates each record and ranks the records with a transparent, deterministic score. The weights are visible in
-  the code, and every line of the brief shows the score's parts.
-- Writes a coordination brief as JSON. The brief keeps each record's source and date and flags stale or incomplete
-  records.
+  the code.
+- Writes a coordination brief as JSON. The brief keeps each record's source and date, marks every item
+  provisional and requires human review. Checking data freshness is planned for v0.2.
 - 4 tests.
 
 `data/sample_needs.csv` is a **synthetic** example with neutral area names. It contains no real figures.
