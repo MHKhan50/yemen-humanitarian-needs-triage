@@ -1,0 +1,84 @@
+{
+ "2025": {
+  "pair": "HNO 2025 vs IPC current May-Aug 2025",
+  "districts": 329,
+  "counts": {
+   "spearman": 0.984,
+   "top20_overlap": 18
+  },
+  "shares": {
+   "spearman": 0.486,
+   "top20_overlap": 6
+  },
+  "pin_share_median": 0.55,
+  "ipc_share_median": 0.5,
+  "top20_ipc_share_districts_outside_top_100_by_pin_share": 3,
+  "largest_gaps": [
+   {
+    "name": "Al Masilah",
+    "governorate": "Al Maharah",
+    "pin_share": 0.6,
+    "ipc_share": 0.35,
+    "rank_pin_share": 40.0,
+    "rank_ipc_share": 316.0
+   },
+   {
+    "name": "Wadrah",
+    "governorate": "Hajjah",
+    "pin_share": 0.424,
+    "ipc_share": 0.6,
+    "rank_pin_share": 255.0,
+    "rank_ipc_share": 3.0
+   },
+   {
+    "name": "Al Wazi'yah",
+    "governorate": "Ta'iz",
+    "pin_share": 0.643,
+    "ipc_share": 0.4,
+    "rank_pin_share": 30.0,
+    "rank_ipc_share": 270.0
+   },
+   {
+    "name": "As Sudah",
+    "governorate": "Amran",
+    "pin_share": 0.424,
+    "ipc_share": 0.6,
+    "rank_pin_share": 254.0,
+    "rank_ipc_share": 18.5
+   },
+   {
+    "name": "Dhubab",
+    "governorate": "Ta'iz",
+    "pin_share": 0.609,
+    "ipc_share": 0.45,
+    "rank_pin_share": 31.0,
+    "rank_ipc_share": 266.0
+   },
+   {
+    "name": "Shu'ub",
+    "governorate": "Sana'a City",
+    "pin_share": 0.6,
+    "ipc_share": 0.4,
+    "rank_pin_share": 70.0,
+    "rank_ipc_share": 298.0
+   },
+   {
+    "name": "Sharas",
+    "governorate": "Hajjah",
+    "pin_share": 0.419,
+    "ipc_share": 0.55,
+    "rank_pin_share": 260.0,
+    "rank_ipc_share": 33.0
+   },
+   {
+    "name": "Al Hali",
+    "governorate": "Al Hodeidah",
+    "pin_share": 0.7,
+    "ipc_share": 0.45,
+    "rank_pin_share": 25.0,
+    "rank_ipc_share": 250.0
+   }
+  ]
+ },
+ "ipc_share_distinct_values": 8
+}

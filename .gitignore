@@ -4,3 +4,4 @@ __pycache__/
 *.py[cod]
 reports/*.json
 .DS_Store
+hapi_study/results/raw_*.csv
