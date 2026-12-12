@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "Yemen humanitarian needs triage: do HNO people-in-need and IPC phase 3+ rank districts the same way?"
-abstract: "For 329 Yemeni districts in 2025 (HDX HAPI), HNO intersectoral people in need and IPC current phase 3+ agree almost perfectly as counts (Spearman 0.98) but only moderately as shares of population (0.49), with 6 of the top 20 districts in common; some districts rank near the top on one measure and near the bottom on the other. Includes a traceable area-and-sector needs ranking prototype."
-version: 0.1.0
+abstract: "For 329 Yemeni districts in 2025 (HDX HAPI), HNO intersectoral people in need and IPC current phase 3+ agree almost perfectly as counts (Spearman 0.98) but only moderately as shares of population (0.49), with 6 of the top 20 districts in common; some districts rank near the top on one measure and near the bottom on the other. Across 11 countries with both tables at district level, the same pattern holds in 5 of the 7 with district populations (Sudan: 0.79 on counts, 0.10 on shares), and in Mali and Afghanistan the two analyses are not comparable as published. Includes a traceable area-and-sector needs ranking prototype."
+version: 0.2.0
 date-released: 2026-12-12
 authors:
   - family-names: Hussain

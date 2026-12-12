@@ -1,0 +1,248 @@
+{
+ "countries": {
+  "YEM": {
+   "hno_year": "2025",
+   "ipc_period_start": "2025-05-01T00:00:00",
+   "districts": 329,
+   "pin_districts": 333,
+   "k": 33,
+   "chance_overlap": 3.31,
+   "counts": {
+    "spearman": 0.9840675695518807,
+    "topk_overlap": 28
+   },
+   "shares": {
+    "districts": 329,
+    "k": 33,
+    "chance_overlap": 3.31,
+    "spearman": 0.48608359489246555,
+    "spearman_ci95": [
+     0.3948582022344785,
+     0.5652163373530191
+    ],
+    "topk_overlap": 7,
+    "pin_share_median": 0.550002180372906,
+    "ipc_share_median": 0.5
+   }
+  },
+  "AFG": {
+   "hno_year": "2025",
+   "ipc_period_start": "2025-09-01T00:00:00",
+   "districts": 28,
+   "pin_districts": 401,
+   "k": 5,
+   "chance_overlap": 0.89,
+   "counts": {
+    "spearman": 0.09852216748768472,
+    "topk_overlap": 1
+   },
+   "shares": {
+    "districts": 28,
+    "k": 5,
+    "chance_overlap": 0.89,
+    "spearman": 0.11943776345114995,
+    "spearman_ci95": [
+     -0.2454245194452229,
+     0.43696962850604026
+    ],
+    "topk_overlap": 0,
+    "pin_share_median": 0.47956193834123795,
+    "ipc_share_median": 1.5
+   }
+  },
+  "SDN": {
+   "hno_year": "2025",
+   "ipc_period_start": "2025-09-01T00:00:00",
+   "districts": 187,
+   "pin_districts": 188,
+   "k": 19,
+   "chance_overlap": 1.93,
+   "counts": {
+    "spearman": 0.7924929955026155,
+    "topk_overlap": 12
+   },
+   "shares": {
+    "districts": 187,
+    "k": 19,
+    "chance_overlap": 1.93,
+    "spearman": 0.10480572128468982,
+    "spearman_ci95": [
+     -0.06063037286771925,
+     0.25191160355831393
+    ],
+    "topk_overlap": 8,
+    "pin_share_median": 0.6600026439538441,
+    "ipc_share_median": 0.3937753772355574
+   }
+  },
+  "SSD": {
+   "hno_year": "2025",
+   "ipc_period_start": "2025-09-01T00:00:00",
+   "districts": 77,
+   "pin_districts": 79,
+   "k": 8,
+   "chance_overlap": 0.83,
+   "counts": {
+    "spearman": 0.8154214206845785,
+    "topk_overlap": 5
+   },
+   "shares": {
+    "districts": 77,
+    "k": 8,
+    "chance_overlap": 0.83,
+    "spearman": 0.5967190704032809,
+    "spearman_ci95": [
+     0.4186778188769332,
+     0.7294962010898652
+    ],
+    "topk_overlap": 3,
+    "pin_share_median": 0.6722514776625078,
+    "ipc_share_median": 0.4532810912502613
+   }
+  },
+  "NGA": {
+   "hno_year": "2025",
+   "ipc_period_start": "2025-03-01T00:00:00",
+   "districts": 65,
+   "pin_districts": 65,
+   "k": 6,
+   "chance_overlap": 0.55,
+   "counts": {
+    "spearman": 0.5949513749871546,
+    "topk_overlap": 3
+   }
+  },
+  "MLI": {
+   "hno_year": "2025",
+   "ipc_period_start": "2025-10-01T00:00:00",
+   "districts": 32,
+   "pin_districts": 50,
+   "k": 5,
+   "chance_overlap": 0.78,
+   "counts": {
+    "spearman": 0.3574046920821114,
+    "topk_overlap": 2
+   },
+   "shares": {
+    "districts": 32,
+    "k": 5,
+    "chance_overlap": 0.78,
+    "spearman": 0.6986803519061583,
+    "spearman_ci95": [
+     0.4464923948094815,
+     0.8279048602964814
+    ],
+    "topk_overlap": 2,
+    "pin_share_median": 0.49330277894789876,
+    "ipc_share_median": 0.03933954445501049
+   }
+  },
+  "NER": {
+   "hno_year": "2025",
+   "ipc_period_start": "2025-10-01T00:00:00",
+   "districts": 32,
+   "pin_districts": 36,
+   "k": 5,
+   "chance_overlap": 0.78,
+   "counts": {
+    "spearman": 0.2316715542521994,
+    "topk_overlap": 1
+   }
+  },
+  "TCD": {
+   "hno_year": "2025",
+   "ipc_period_start": "2025-03-01T00:00:00",
+   "districts": 66,
+   "pin_districts": 70,
+   "k": 7,
+   "chance_overlap": 0.74,
+   "counts": {
+    "spearman": 0.5100720175347042,
+    "topk_overlap": 3
+   },
+   "shares": {
+    "districts": 66,
+    "k": 7,
+    "chance_overlap": 0.74,
+    "spearman": 0.271433044567373,
+    "spearman_ci95": [
+     -0.013868351678412428,
+     0.505318225563923
+    ],
+    "topk_overlap": 3,
+    "pin_share_median": 0.27755080693098616,
+    "ipc_share_median": 0.1301463983146552
+   }
+  },
+  "CAF": {
+   "hno_year": "2025",
+   "ipc_period_start": "2025-05-01T00:00:00",
+   "districts": 50,
+   "pin_districts": 52,
+   "k": 5,
+   "chance_overlap": 0.5,
+   "counts": {
+    "spearman": 0.9591836734693876,
+    "topk_overlap": 3
+   },
+   "shares": {
+    "districts": 50,
+    "k": 5,
+    "chance_overlap": 0.5,
+    "spearman": 0.41470383454533255,
+    "spearman_ci95": [
+     0.11556485949159316,
+     0.6682099605976254
+    ],
+    "topk_overlap": 1,
+    "pin_share_median": 0.5183460357424279,
+    "ipc_share_median": 0.4249804534792807
+   }
+  },
+  "MOZ": {
+   "hno_year": "2024",
+   "ipc_period_start": "2024-04-01T00:00:00",
+   "districts": 46,
+   "pin_districts": 117,
+   "k": 5,
+   "chance_overlap": 0.54,
+   "counts": {
+    "spearman": 0.31766882516188716,
+    "topk_overlap": 0
+   }
+  },
+  "CMR": {
+   "hno_year": "2025",
+   "ipc_period_start": "2025-10-01T00:00:00",
+   "districts": 42,
+   "pin_districts": 42,
+   "k": 5,
+   "chance_overlap": 0.6,
+   "counts": {
+    "spearman": 0.7549631310266591,
+    "topk_overlap": 3
+   }
+  }
+ },
+ "skipped": {
+  "SOM": "no IPC current admin-2 analysis in an HNO year with 15+ matching districts",
+  "HTI": "no IPC current admin-2 analysis in an HNO year with 15+ matching districts",
+  "SYR": "missing ipc",
+  "COD": "no admin-2 intersectoral PIN",
+  "ETH": "no admin-2 intersectoral PIN",
+  "BFA": "no admin-2 intersectoral PIN",
+  "MMR": "missing ipc",
+  "COL": "missing ipc",
+  "VEN": "missing ipc",
+  "LBN": "missing needs",
+  "PSE": "missing needs",
+  "UKR": "missing ipc",
+  "BDI": "missing needs",
+  "KEN": "missing needs",
+  "SLV": "no IPC current admin-2 analysis in an HNO year with 15+ matching districts",
+  "GTM": "no IPC current admin-2 analysis in an HNO year with 15+ matching districts",
+  "HND": "no IPC current admin-2 analysis in an HNO year with 15+ matching districts",
+  "ZWE": "missing needs, ipc",
+  "MWI": "missing needs"
+ }
+}
