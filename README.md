@@ -1,6 +1,7 @@
 # Yemen Humanitarian Needs Triage
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25136428.svg)](https://doi.org/10.5281/zenodo.25136428)
+[![tests](https://github.com/MHKhan50/yemen-humanitarian-needs-triage/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/yemen-humanitarian-needs-triage/actions/workflows/tests.yml)
 
 **How can area- and sector-level humanitarian needs be ranked in a way that a coordinator can check line by line,
 with every number traceable to its source and date?**
