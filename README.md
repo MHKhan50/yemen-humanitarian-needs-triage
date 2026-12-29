@@ -11,30 +11,7 @@ Version `0.1.0` (prototype) · Python 3.9+ · standard library only
 This is a non-military, humanitarian decision-support prototype. It does not model conflict, identify targets,
 infer positions or suggest routes through conflict areas. Every output is a recommendation for **human review**.
 
-## What works in v0.1
-- Reads a CSV of needs per area and sector: people affected, severity (1–5), access constraint (1–5), source and
-  observation date.
-- Validates each record and ranks the records with a transparent, deterministic score. The weights are visible in
-  the code.
-- Writes a coordination brief as JSON. The brief keeps each record's source and date, marks every item
-  provisional and requires human review. Checking data freshness is planned for v0.2.
-- 4 tests.
-
-`data/sample_needs.csv` is a **synthetic** example with neutral area names. It contains no real figures.
-
-## Next: real data (v0.2)
-- Load the public Yemen datasets on OCHA's Humanitarian Data Exchange (HDX): people-in-need by district and cluster
-  from the Humanitarian Needs Overview, and IOM DTM displacement figures. Keep their dataset ids, dates and licences
-  in a manifest.
-- Compare the transparent score against the official cluster priorities. Measure rank agreement, and record where
-  and why they differ.
-- Test sensitivity to the weights and to stale data.
-
-## Run
-```bash
-pip install -e ".[dev]" && pytest -q
-yemenrelief --input data/sample_needs.csv --output reports/priority_brief.json
-```
+**Main finding (real data):** By headcount the two measures agree almost perfectly.
 
 ## Real-data study: do two official measures of need rank Yemen's districts the same way?
 
@@ -115,6 +92,33 @@ Findings:
 Limits of the multi-country check: one year per country (2025, Mozambique 2024); the district match is by admin-2
 code, so countries whose IPC analysis uses other units (livelihood zones, groups of districts) drop out or match
 poorly; shares need an HNO population table, which 4 of the 11 countries lack at district level.
+
+## Prototype (v0.1)
+- Reads a CSV of needs per area and sector: people affected, severity (1–5), access constraint (1–5), source and
+  observation date.
+- Validates each record and ranks the records with a transparent, deterministic score. The weights are visible in
+  the code.
+- Writes a coordination brief as JSON. The brief keeps each record's source and date, marks every item
+  provisional and requires human review. Checking data freshness is planned for v0.2.
+- 4 tests.
+
+`data/sample_needs.csv` is a **synthetic** example with neutral area names. It contains no real figures.
+
+## Run
+```bash
+pip install -e ".[dev]" && pytest -q
+yemenrelief --input data/sample_needs.csv --output reports/priority_brief.json
+```
+
+## Limitations
+
+- **Real-data study:** One year; IPC shares are published in 5% steps (only 8 distinct values), which coarsens the share ranking; the HNO people-in-need figure partly draws on food-security analysis, so the two are not independent.
+
+## Roadmap
+
+- Compare the transparent score against the official cluster priorities. Measure rank agreement, and record where
+  and why they differ.
+- Test sensitivity to the weights and to stale data.
 
 ## Licence and citation
 MIT. See `CITATION.cff`.
